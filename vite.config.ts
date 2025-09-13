@@ -3,11 +3,17 @@ import react from "@vitejs/plugin-react-swc";
 import path from "path";
 
 export default defineConfig({
-  base: "/my-portfolio/", 
+  // vite.config.ts
+  base: "/my-portfolio/",
+
   plugins: [react()],
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
     },
+  },
+  server: {
+    port: 8080,
+    open: true,
   },
 });
