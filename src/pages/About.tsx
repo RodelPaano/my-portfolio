@@ -4,9 +4,18 @@ import { Calendar, MapPin, GraduationCap, Briefcase } from "lucide-react";
 
 const About = () => {
   const skills = [
-    { category: "Frontend", items: ["React", "TypeScript", "Tailwind CSS", "JavaScript"] },
-    { category: "Backend", items: ["Node.js", "Express", "ASP.NET/C#", "PHP/LARAVEL", "JAVA"] },
-    { category: "Database", items: ["MySql", "MongoDB", "Firebase", "SQLServer"]},
+    {
+      category: "Frontend",
+      items: ["React", "TypeScript", "Tailwind CSS", "JavaScript"],
+    },
+    {
+      category: "Backend",
+      items: ["Node.js", "Express", "ASP.NET/C#", "PHP/LARAVEL", "JAVA"],
+    },
+    {
+      category: "Database",
+      items: ["MySql", "MongoDB", "Firebase", "SQLServer"],
+    },
     { category: "Tools", items: ["Git", "Docker", "VS Code", "Swagger"] },
   ];
 
@@ -16,14 +25,17 @@ const About = () => {
       title: "Bachelor Science Information Technology Student",
       organization: "Eastern Samar State University GUIUAN Eastern Samar",
       period: "2020 - 2025",
-      description: "Learning Information technology basic fundamentals and OOP."
+      description:
+        "Learning Information technology basic fundamentals and OOP.",
     },
     {
       type: "experience",
-      title: "I Have No Experience Yet But I Have have some Systems and My Capstone Project",
+      title:
+        "I Have No Experience Yet But I Have have some Systems and My Capstone Project",
       organization: "None",
       period: "None",
-      description: "Developed responsive web applications using React and JavaScript."
+      description:
+        "Developed responsive web applications using React and JavaScript.",
     },
   ];
 
@@ -36,8 +48,9 @@ const About = () => {
             About Me
           </h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Passionate developer with a love for creating Systems, functional web applications.
-            Always eager to learn new technologies and solve complex problems to gain more knowledge about Development.
+            Passionate developer with a love for creating Systems, functional
+            web applications. Always eager to learn new technologies and solve
+            complex problems to gain more knowledge about Development.
           </p>
         </div>
 
@@ -46,7 +59,7 @@ const About = () => {
           {/* Profile Image Section */}
           <div className="flex justify-center lg:justify-start">
             <img
-              src="/profile.jpg" // ibutang dinhi imo profile image (e.g. /public/profile.jpg)
+              src="../../public/CamScanner 11-21-2023 07.27_1.jpg"
               alt="Profile"
               className="w-64 h-64 object-cover rounded-2xl shadow-lg border-4 border-blue-500"
             />
@@ -86,7 +99,10 @@ const About = () => {
               <ul className="space-y-2 text-muted-foreground">
                 <li>• Love Coding at Night with coffee ☕</li>
                 <li>• Favorite tech stack: React + JavaScript + Tailwind</li>
-                <li>• Favorite backend Languages: Node.js + Express + ASP.NET + PHP Laravel</li>
+                <li>
+                  • Favorite backend Languages: Node.js + Express + ASP.NET +
+                  PHP Laravel
+                </li>
                 <li>• Always learning something new 📚</li>
                 <li>• Dream project: Building the next big thing 🚀</li>
               </ul>

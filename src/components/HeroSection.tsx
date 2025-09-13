@@ -1,11 +1,16 @@
 import { Button } from "@/components/ui/button";
 import { Github, Linkedin, Mail, Download, Facebook } from "lucide-react";
 import { Link } from "react-router-dom";
+import TypingAnimation from "./ui/typingAnimation";
 
 const HeroSection = () => {
   const socialLinks = [
     { icon: Github, href: "https://github.com/RodelPaano/", label: "GitHub" },
-    { icon: Facebook, href: "https://web.facebook.com/rodelmacawile.paano", label: "faceBook" },
+    {
+      icon: Facebook,
+      href: "https://web.facebook.com/rodelmacawile.paano",
+      label: "faceBook",
+    },
     { icon: Mail, href: "mailto:your.rodel09paano@gmail.com", label: "Email" },
   ];
 
@@ -34,32 +39,33 @@ const HeroSection = () => {
 
           {/* Main Heading with Typing Effect */}
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6">
-            <span className="gradient-text">Aspiring Developer</span>
+            <span className="text-4xl font-bold text-primary block">
+              <TypingAnimation
+                strings={['"Hi!"', "I'm Rodel."]}
+                autoStart={true}
+              />
+            </span>
+            <span className="gradient-text block">Aspiring Developer</span>
             <br />
-            <span className="text-2xl md:text-3xl lg:text-4xl font-normal text-muted-foreground typing-animation">
+            <span className="text-2xl md:text-3xl lg:text-4xl font-normal text-muted-foreground typing-animation block">
               Web Developer | Problem Solver
             </span>
           </h1>
 
           {/* Subtitle */}
           <p className="text-lg md:text-xl text-muted-foreground mb-12 max-w-2xl mx-auto leading-relaxed">
-            Passionate about creating System, functional web applications. 
+            Passionate about creating System, functional web applications.
             Always learning, always growing, always coding.
           </p>
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
-            <Button
-              onClick={handleDownloadCV}
-              className="hero-button group"
-            >
+            <Button onClick={handleDownloadCV} className="hero-button group">
               <Download className="w-4 h-4 mr-2 group-hover:animate-bounce" />
               Download CV
             </Button>
             <Button variant="outline" size="lg" asChild>
-              <Link to="/projects">
-                View My Work
-              </Link>
+              <Link to="/projects">View My Work</Link>
             </Button>
           </div>
 
